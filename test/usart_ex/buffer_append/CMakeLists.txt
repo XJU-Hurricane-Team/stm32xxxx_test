@@ -1,0 +1,2 @@
+add_library(utils_buffer_append OBJECT buffer_append.c)
+target_link_libraries(utils_buffer_append PUBLIC stm32cubemx)

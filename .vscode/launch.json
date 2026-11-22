@@ -1,0 +1,56 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Cortex Debug (attch)",
+            "cwd": "${workspaceFolder}",
+            "executable": "build/Debug/mcu2linux.elf",
+            "showDevDebugOutput": "raw",
+            "request": "attach",
+            "type": "cortex-debug",
+            "servertype": "stlink",
+            "liveWatch": {
+                "enabled": true,
+                "samplesPerSecond": 2
+            }
+        },
+        {
+            "name": "Cortex Debug",
+            "cwd": "${workspaceFolder}",
+            "executable": "build/Debug/mcu2linux.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "runToEntryPoint": "main",
+            "servertype": "stlink",
+            "liveWatch": {
+                "enabled": true,
+                "samplesPerSecond": 4
+            }
+        },
+        {
+            "name": "STM32: . · ST-Link 调试",
+            "type": "cortex-debug",
+            "request": "launch",
+            "cwd": "${workspaceFolder}/",
+            "executable": "${command:stm32flash.prepareDebug}",
+            "stm32flashFolderName": "mcu2linux",
+            "stm32flashSource": ".",
+            "stm32flashManaged": true,
+            "runToEntryPoint": "main",
+            "gdbPath": "C:\\msys64\\ucrt64\\bin\\gdb-multiarch.exe",
+            "servertype": "openocd",
+            "serverpath": "C:\\Users\\wukan\\AppData\\Local\\Microsoft\\WinGet\\Packages\\xpack-dev-tools.openocd-xpack_Microsoft.Winget.Source_8wekyb3d8bbwe\\xpack-openocd-0.12.0-7\\bin\\openocd.exe",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/stm32g4x.cfg"
+            ],
+            "openOCDLaunchCommands": [
+                "adapter speed 4000",
+                "adapter serial 35FF6D064243343235210857"
+            ]
+        }
+    ]
+}

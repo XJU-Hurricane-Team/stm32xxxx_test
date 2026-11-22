@@ -1,0 +1,16 @@
+{
+    "stm32flash.projectProfiles": {
+        ".": {
+            "serialNumber": "35FF6D064243343235210857"
+        }
+    },
+    "clangd.path": "C:/msys64/clang64/bin/clangd.exe",
+    "clangd.arguments": [
+        "--query-driver=*arm-none-eabi-gcc*",
+        "--background-index",
+        "--clang-tidy",
+        "--header-insertion=never",
+        "--completion-style=detailed"
+    ],
+    "C_Cpp.intelliSenseEngine": "disabled"
+}

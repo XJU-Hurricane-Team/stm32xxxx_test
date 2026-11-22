@@ -1,0 +1,9 @@
+CompileFlags:
+  CompilationDatabase: build/Debug
+  Compiler: arm-none-eabi-gcc
+  BuiltinHeaders: QueryDriver
+  Remove:
+    - -fstack-usage
+
+Index:
+  Background: Build
