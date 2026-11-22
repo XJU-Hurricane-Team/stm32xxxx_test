@@ -5,7 +5,7 @@
 ## 设计规范
 - 通过cubemx修改硬件相关
     - 添加多个板子的 test.ioc设置(通过git branch实现)               （待实现）
-- 尽量不修改cubemx库，多时候注册回调
+- 尽量不修改cubemx库，多使用注册回调
 - test_core 为测试程序的核心，包含初始化，日志输出等基础功能，
     - 需要确保串口可用（如果没有，修改logger/port层到你喜欢的输出）
 、- peripheral_test 里包含要测试的外设
