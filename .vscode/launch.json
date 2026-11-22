@@ -7,7 +7,7 @@
         {
             "name": "Cortex Debug (attch)",
             "cwd": "${workspaceFolder}",
-            "executable": "build/Debug/mcu2linux.elf",
+            "executable": "build/Debug/test.elf",
             "showDevDebugOutput": "raw",
             "request": "attach",
             "type": "cortex-debug",
@@ -20,7 +20,7 @@
         {
             "name": "Cortex Debug",
             "cwd": "${workspaceFolder}",
-            "executable": "build/Debug/mcu2linux.elf",
+            "executable": "build/Debug/test.elf",
             "request": "launch",
             "type": "cortex-debug",
             "runToEntryPoint": "main",

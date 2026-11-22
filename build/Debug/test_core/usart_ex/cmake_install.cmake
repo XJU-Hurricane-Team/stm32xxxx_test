@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/wukan/Desktop/rs485test/test_core/usart_ex
+# Install script for directory: C:/Users/wukan/Desktop/stm32G4test/test_core/usart_ex
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,6 +40,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/usart_ex/install_local_manifest.txt"
+  file(WRITE "C:/Users/wukan/Desktop/stm32G4test/build/Debug/test_core/usart_ex/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

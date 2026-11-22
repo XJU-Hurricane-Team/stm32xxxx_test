@@ -64,7 +64,7 @@ extern UART_HandleTypeDef huart3;
 extern TIM_HandleTypeDef htim7;
 
 /* USER CODE BEGIN EV */
-
+extern void uart_dmarx_idle_callback(UART_HandleTypeDef *huart);
 /* USER CODE END EV */
 
 /******************************************************************************/
@@ -241,7 +241,11 @@ void DMA1_Channel6_IRQHandler(void)
 void USART3_IRQHandler(void)
 {
   /* USER CODE BEGIN USART3_IRQn 0 */
-
+  if (__HAL_UART_GET_FLAG(&huart3, UART_FLAG_IDLE) != RESET)
+  {
+    __HAL_UART_CLEAR_IDLEFLAG(&huart3);
+    uart_dmarx_idle_callback(&huart3);
+  }
   /* USER CODE END USART3_IRQn 0 */
   HAL_UART_IRQHandler(&huart3);
   /* USER CODE BEGIN USART3_IRQn 1 */

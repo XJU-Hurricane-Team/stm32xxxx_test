@@ -1,9 +1,11 @@
-#这里要按依赖顺序排布 例如logger依赖usart_ex要放它前面
+#
+# 测试程序的核心用于输出日志等等
+#
+
 add_subdirectory(usart_ex)
 add_subdirectory(logger)
-add_subdirectory(Misc)
 
-set(LIB_NAME main_test)
+set(LIB_NAME test_core)
 
 add_library(${LIB_NAME} STATIC
 main_test.c
@@ -16,7 +18,7 @@ PRIVATE
 stm32cubemx
 FreeRTOS
 
-Misc
 USART_EX
 logger
+peripherals_test
 )

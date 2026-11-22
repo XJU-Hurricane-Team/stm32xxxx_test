@@ -1,3 +1,0 @@
-C:/Users/wukan/Desktop/rs485test/Core/Src/spi.c:32:6:MX_SPI1_Init	8	static
-C:/Users/wukan/Desktop/rs485test/Core/Src/spi.c:65:6:HAL_SPI_MspInit	48	static
-C:/Users/wukan/Desktop/rs485test/Core/Src/spi.c:134:6:HAL_SPI_MspDeInit	16	static

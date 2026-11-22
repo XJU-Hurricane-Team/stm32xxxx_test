@@ -1,0 +1,76 @@
+{
+	"abstract" : true,
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"peripherals_test/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 6,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 16,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 21,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"id" : "peripherals_test::@f75067b5b1a82627ba6e",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "rs485_test::@135020f60b41d98958d9"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "Misc::@0ed02b98f38e06453fc6"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "rs485_test::@135020f60b41d98958d9"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "Misc::@0ed02b98f38e06453fc6"
+		}
+	],
+	"name" : "peripherals_test",
+	"paths" : 
+	{
+		"build" : "peripherals_test",
+		"source" : "peripherals_test"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

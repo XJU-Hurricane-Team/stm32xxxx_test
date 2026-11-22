@@ -1,3 +1,14 @@
+/**
+ * @file main_test.c
+ * @author wkn
+ * @brief 测试主程序，随手加的测试代码可以写这里
+ * @version 0.1
+ * @date 2026-11-22
+ * 
+ * @copyright Copyright (c) 2026
+ * 
+ */
+
 #include "main_test.h"
 
 #include "FreeRTOS.h"
@@ -5,7 +16,7 @@
 #include "logger.h"
 #include "main.h"
 
-#define LOG_TAG "TEST"
+#define LOG_TAG "MIAN_TEST"
 
 #define TEST_TASK_STACK_WORDS 1024U
 #define TEST_TASK_PRIO        4U

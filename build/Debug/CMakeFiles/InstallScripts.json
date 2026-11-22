@@ -1,13 +1,15 @@
 {
 	"InstallScripts" : 
 	[
-		"C:/Users/wukan/Desktop/rs485test/build/Debug/cmake_install.cmake",
-		"C:/Users/wukan/Desktop/rs485test/build/Debug/cmake/stm32cubemx/cmake_install.cmake",
-		"C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/cmake_install.cmake",
-		"C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/usart_ex/cmake_install.cmake",
-		"C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/logger/cmake_install.cmake",
-		"C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/logger/port/cmake_install.cmake",
-		"C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/Misc/cmake_install.cmake"
+		"C:/Users/wukan/Desktop/stm32G4test/build/Debug/cmake_install.cmake",
+		"C:/Users/wukan/Desktop/stm32G4test/build/Debug/cmake/stm32cubemx/cmake_install.cmake",
+		"C:/Users/wukan/Desktop/stm32G4test/build/Debug/test_core/cmake_install.cmake",
+		"C:/Users/wukan/Desktop/stm32G4test/build/Debug/test_core/usart_ex/cmake_install.cmake",
+		"C:/Users/wukan/Desktop/stm32G4test/build/Debug/test_core/logger/cmake_install.cmake",
+		"C:/Users/wukan/Desktop/stm32G4test/build/Debug/test_core/logger/port/cmake_install.cmake",
+		"C:/Users/wukan/Desktop/stm32G4test/build/Debug/peripherals_test/cmake_install.cmake",
+		"C:/Users/wukan/Desktop/stm32G4test/build/Debug/peripherals_test/rs485_test/cmake_install.cmake",
+		"C:/Users/wukan/Desktop/stm32G4test/build/Debug/peripherals_test/Misc/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

@@ -1,6 +1,0 @@
-C:/Users/wukan/Desktop/rs485test/Core/Src/app_freertos.c:75:13:configureTimerForRunTimeStats	4	static
-C:/Users/wukan/Desktop/rs485test/Core/Src/app_freertos.c:80:22:getRunTimeCounterValue	4	static
-C:/Users/wukan/Desktop/rs485test/Core/Src/app_freertos.c:87:6:vApplicationTickHook	4	static
-C:/Users/wukan/Desktop/rs485test/Core/Src/app_freertos.c:98:6:vApplicationStackOverflowHook	16	static
-C:/Users/wukan/Desktop/rs485test/Core/Src/app_freertos.c:111:6:MX_FREERTOS_Init	8	static
-C:/Users/wukan/Desktop/rs485test/Core/Src/app_freertos.c:153:6:StartDefaultTask	16	static
