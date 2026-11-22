@@ -1,0 +1,13 @@
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:27:20:level_tag	16	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:44:13:logger_task	328	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:111:6:logger_init	32	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:134:6:logger_register_backend	16	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:145:6:logger_register_write	16	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:159:6:logger_backend_is_ready	4	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:164:13:logger_vpost	136	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:189:6:logger_post_tag	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:198:6:logger_post	28	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:207:13:logger_vpost_isr	144	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:239:6:logger_post_tag_isr	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:248:6:logger_post_isr	28	static
+C:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c:257:10:logger_get_dropped_count	4	static

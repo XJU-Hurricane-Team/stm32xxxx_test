@@ -54,7 +54,7 @@ build CMakeFiles/test.dir/Core/Src/main.c.obj: C_COMPILER__test_unscanned_Debug 
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\main.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -64,7 +64,7 @@ build CMakeFiles/test.dir/Core/Src/gpio.c.obj: C_COMPILER__test_unscanned_Debug 
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\gpio.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -74,7 +74,7 @@ build CMakeFiles/test.dir/Core/Src/app_freertos.c.obj: C_COMPILER__test_unscanne
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\app_freertos.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -84,7 +84,7 @@ build CMakeFiles/test.dir/Core/Src/dma.c.obj: C_COMPILER__test_unscanned_Debug C
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\dma.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -94,7 +94,7 @@ build CMakeFiles/test.dir/Core/Src/spi.c.obj: C_COMPILER__test_unscanned_Debug C
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\spi.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -104,7 +104,7 @@ build CMakeFiles/test.dir/Core/Src/usart.c.obj: C_COMPILER__test_unscanned_Debug
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\usart.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -114,7 +114,7 @@ build CMakeFiles/test.dir/Core/Src/stm32g4xx_it.c.obj: C_COMPILER__test_unscanne
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\stm32g4xx_it.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -124,7 +124,7 @@ build CMakeFiles/test.dir/Core/Src/stm32g4xx_hal_msp.c.obj: C_COMPILER__test_uns
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\stm32g4xx_hal_msp.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -134,7 +134,7 @@ build CMakeFiles/test.dir/Core/Src/stm32g4xx_hal_timebase_tim.c.obj: C_COMPILER_
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\stm32g4xx_hal_timebase_tim.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -144,7 +144,7 @@ build CMakeFiles/test.dir/Core/Src/sysmem.c.obj: C_COMPILER__test_unscanned_Debu
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\sysmem.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -154,7 +154,7 @@ build CMakeFiles/test.dir/Core/Src/syscalls.c.obj: C_COMPILER__test_unscanned_De
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\Core\Src\syscalls.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -164,7 +164,7 @@ build CMakeFiles/test.dir/startup_stm32g474xx.s.obj: ASM_COMPILER__test_unscanne
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\test.dir\startup_stm32g474xx.s.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -x assembler-with-cpp -MMD -MP -g
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core
   OBJECT_DIR = CMakeFiles\test.dir
   OBJECT_FILE_DIR = CMakeFiles\test.dir
   TARGET_SUPPORT_DIR = CMakeFiles\test.dir
@@ -177,11 +177,11 @@ build CMakeFiles/test.dir/startup_stm32g474xx.s.obj: ASM_COMPILER__test_unscanne
 #############################################
 # Link the executable test.elf
 
-build test.elf: C_EXECUTABLE_LINKER__test_Debug cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_spi.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_spi_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj CMakeFiles/test.dir/Core/Src/main.c.obj CMakeFiles/test.dir/Core/Src/gpio.c.obj CMakeFiles/test.dir/Core/Src/app_freertos.c.obj CMakeFiles/test.dir/Core/Src/dma.c.obj CMakeFiles/test.dir/Core/Src/spi.c.obj CMakeFiles/test.dir/Core/Src/usart.c.obj CMakeFiles/test.dir/Core/Src/stm32g4xx_it.c.obj CMakeFiles/test.dir/Core/Src/stm32g4xx_hal_msp.c.obj CMakeFiles/test.dir/Core/Src/stm32g4xx_hal_timebase_tim.c.obj CMakeFiles/test.dir/Core/Src/sysmem.c.obj CMakeFiles/test.dir/Core/Src/syscalls.c.obj CMakeFiles/test.dir/startup_stm32g474xx.s.obj | test/libmain_test.a test/Misc/libMisc.a test/logger/liblogger.a test/usart_ex/libUSART_EX.a || cmake/stm32cubemx/FreeRTOS cmake/stm32cubemx/STM32_Drivers test/Misc/libMisc.a test/libmain_test.a test/logger/liblogger.a test/logger/port/logger_port test/usart_ex/libUSART_EX.a
+build test.elf: C_EXECUTABLE_LINKER__test_Debug cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_spi.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_spi_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj CMakeFiles/test.dir/Core/Src/main.c.obj CMakeFiles/test.dir/Core/Src/gpio.c.obj CMakeFiles/test.dir/Core/Src/app_freertos.c.obj CMakeFiles/test.dir/Core/Src/dma.c.obj CMakeFiles/test.dir/Core/Src/spi.c.obj CMakeFiles/test.dir/Core/Src/usart.c.obj CMakeFiles/test.dir/Core/Src/stm32g4xx_it.c.obj CMakeFiles/test.dir/Core/Src/stm32g4xx_hal_msp.c.obj CMakeFiles/test.dir/Core/Src/stm32g4xx_hal_timebase_tim.c.obj CMakeFiles/test.dir/Core/Src/sysmem.c.obj CMakeFiles/test.dir/Core/Src/syscalls.c.obj CMakeFiles/test.dir/startup_stm32g474xx.s.obj | test_core/libmain_test.a test_core/Misc/libMisc.a test_core/logger/liblogger.a test_core/usart_ex/libUSART_EX.a || cmake/stm32cubemx/FreeRTOS cmake/stm32cubemx/STM32_Drivers test_core/Misc/libMisc.a test_core/libmain_test.a test_core/logger/liblogger.a test_core/logger/port/logger_port test_core/usart_ex/libUSART_EX.a
   CONFIG = Debug
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3
   LINK_FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -T "C:/Users/wukan/Desktop/rs485test/STM32G474XX_FLASH.ld" --specs=nano.specs -Wl,-Map=test.map -Wl,--gc-sections -Wl,--print-memory-usage -Wl,-u,_printf_float
-  LINK_LIBRARIES = -lm  test/libmain_test.a  test/Misc/libMisc.a  test/logger/liblogger.a  test/usart_ex/libUSART_EX.a
+  LINK_LIBRARIES = -lm  test_core/libmain_test.a  test_core/Misc/libMisc.a  test_core/logger/liblogger.a  test_core/usart_ex/libUSART_EX.a
   OBJECT_DIR = CMakeFiles\test.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
@@ -588,15 +588,15 @@ build cmake/stm32cubemx/rebuild_cache: phony cmake/stm32cubemx/CMakeFiles/rebuil
 
 build cmake_object_order_depends_target_main_test: phony || cmake_object_order_depends_target_FreeRTOS cmake_object_order_depends_target_Misc cmake_object_order_depends_target_USART_EX cmake_object_order_depends_target_logger cmake_object_order_depends_target_logger_port
 
-build test/CMakeFiles/main_test.dir/main_test.c.obj: C_COMPILER__main_test_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test/main_test.c || cmake_object_order_depends_target_main_test
+build test_core/CMakeFiles/main_test.dir/main_test.c.obj: C_COMPILER__main_test_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test_core/main_test.c || cmake_object_order_depends_target_main_test
   CONFIG = Debug
   DEFINES = -DDEBUG -DENABLE_DEFAULT_PORT=1 -DSTM32G474xx -DUSE_HAL_DRIVER
-  DEP_FILE = test\CMakeFiles\main_test.dir\main_test.c.obj.d
+  DEP_FILE = test_core\CMakeFiles\main_test.dir\main_test.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test/Misc/KEY -IC:/Users/wukan/Desktop/rs485test/test/Misc/LED -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/test/logger/Inc -IC:/Users/wukan/Desktop/rs485test/test/logger/port/.
-  OBJECT_DIR = test\CMakeFiles\main_test.dir
-  OBJECT_FILE_DIR = test\CMakeFiles\main_test.dir
-  TARGET_SUPPORT_DIR = test\CMakeFiles\main_test.dir
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test_core -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core/Misc/KEY -IC:/Users/wukan/Desktop/rs485test/test_core/Misc/LED -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/test_core/logger/Inc -IC:/Users/wukan/Desktop/rs485test/test_core/logger/port/.
+  OBJECT_DIR = test_core\CMakeFiles\main_test.dir
+  OBJECT_FILE_DIR = test_core\CMakeFiles\main_test.dir
+  TARGET_SUPPORT_DIR = test_core\CMakeFiles\main_test.dir
 
 
 # =============================================================================
@@ -604,45 +604,45 @@ build test/CMakeFiles/main_test.dir/main_test.c.obj: C_COMPILER__main_test_unsca
 
 
 #############################################
-# Link the static library test\libmain_test.a
+# Link the static library test_core\libmain_test.a
 
-build test/libmain_test.a: C_STATIC_LIBRARY_LINKER__main_test_Debug cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj test/CMakeFiles/main_test.dir/main_test.c.obj || cmake/stm32cubemx/FreeRTOS test/Misc/libMisc.a test/logger/liblogger.a test/logger/port/logger_port test/usart_ex/libUSART_EX.a
+build test_core/libmain_test.a: C_STATIC_LIBRARY_LINKER__main_test_Debug cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj test_core/CMakeFiles/main_test.dir/main_test.c.obj || cmake/stm32cubemx/FreeRTOS test_core/Misc/libMisc.a test_core/logger/liblogger.a test_core/logger/port/logger_port test_core/usart_ex/libUSART_EX.a
   CONFIG = Debug
   LANGUAGE_COMPILE_FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3
-  OBJECT_DIR = test\CMakeFiles\main_test.dir
+  OBJECT_DIR = test_core\CMakeFiles\main_test.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
-  TARGET_FILE = test\libmain_test.a
+  TARGET_FILE = test_core\libmain_test.a
   TARGET_PDB = main_test.a.dbg
-  TARGET_SUPPORT_DIR = test\CMakeFiles\main_test.dir
+  TARGET_SUPPORT_DIR = test_core\CMakeFiles\main_test.dir
 
 
 #############################################
 # Utility command for edit_cache
 
-build test/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test && "C:\Program Files\CMake\bin\cmake-gui.exe" -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
+build test_core/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test_core && "C:\Program Files\CMake\bin\cmake-gui.exe" -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
   DESC = Running CMake cache editor...
   pool = console
   restat = 1
 
-build test/edit_cache: phony test/CMakeFiles/edit_cache.util
+build test_core/edit_cache: phony test_core/CMakeFiles/edit_cache.util
 
 
 #############################################
 # Utility command for rebuild_cache
 
-build test/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
+build test_core/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test_core && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
 
-build test/rebuild_cache: phony test/CMakeFiles/rebuild_cache.util
+build test_core/rebuild_cache: phony test_core/CMakeFiles/rebuild_cache.util
 
 # =============================================================================
 # Write statements declared in CMakeLists.txt:
-# C:/Users/wukan/Desktop/rs485test/test/CMakeLists.txt
+# C:/Users/wukan/Desktop/rs485test/test_core/CMakeLists.txt
 # =============================================================================
 
 # =============================================================================
@@ -654,55 +654,55 @@ build test/rebuild_cache: phony test/CMakeFiles/rebuild_cache.util
 
 build cmake_object_order_depends_target_USART_EX: phony || cmake_object_order_depends_target_FreeRTOS
 
-build test/usart_ex/CMakeFiles/USART_EX.dir/ring_fifo/ring_fifo.c.obj: C_COMPILER__USART_EX_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test/usart_ex/ring_fifo/ring_fifo.c || cmake_object_order_depends_target_USART_EX
+build test_core/usart_ex/CMakeFiles/USART_EX.dir/ring_fifo/ring_fifo.c.obj: C_COMPILER__USART_EX_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test_core/usart_ex/ring_fifo/ring_fifo.c || cmake_object_order_depends_target_USART_EX
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
-  DEP_FILE = test\usart_ex\CMakeFiles\USART_EX.dir\ring_fifo\ring_fifo.c.obj.d
+  DEP_FILE = test_core\usart_ex\CMakeFiles\USART_EX.dir\ring_fifo\ring_fifo.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test/usart_ex -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/buffer_append -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/ring_fifo -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include
-  OBJECT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
-  OBJECT_FILE_DIR = test\usart_ex\CMakeFiles\USART_EX.dir\ring_fifo
-  TARGET_SUPPORT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/buffer_append -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/ring_fifo -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
+  OBJECT_FILE_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir\ring_fifo
+  TARGET_SUPPORT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
 
-build test/usart_ex/CMakeFiles/USART_EX.dir/buffer_append/buffer_append.c.obj: C_COMPILER__USART_EX_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test/usart_ex/buffer_append/buffer_append.c || cmake_object_order_depends_target_USART_EX
+build test_core/usart_ex/CMakeFiles/USART_EX.dir/buffer_append/buffer_append.c.obj: C_COMPILER__USART_EX_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test_core/usart_ex/buffer_append/buffer_append.c || cmake_object_order_depends_target_USART_EX
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
-  DEP_FILE = test\usart_ex\CMakeFiles\USART_EX.dir\buffer_append\buffer_append.c.obj.d
+  DEP_FILE = test_core\usart_ex\CMakeFiles\USART_EX.dir\buffer_append\buffer_append.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test/usart_ex -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/buffer_append -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/ring_fifo -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include
-  OBJECT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
-  OBJECT_FILE_DIR = test\usart_ex\CMakeFiles\USART_EX.dir\buffer_append
-  TARGET_SUPPORT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/buffer_append -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/ring_fifo -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
+  OBJECT_FILE_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir\buffer_append
+  TARGET_SUPPORT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
 
-build test/usart_ex/CMakeFiles/USART_EX.dir/usart_ex_init.c.obj: C_COMPILER__USART_EX_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test/usart_ex/usart_ex_init.c || cmake_object_order_depends_target_USART_EX
+build test_core/usart_ex/CMakeFiles/USART_EX.dir/usart_ex_init.c.obj: C_COMPILER__USART_EX_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_ex_init.c || cmake_object_order_depends_target_USART_EX
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
-  DEP_FILE = test\usart_ex\CMakeFiles\USART_EX.dir\usart_ex_init.c.obj.d
+  DEP_FILE = test_core\usart_ex\CMakeFiles\USART_EX.dir\usart_ex_init.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test/usart_ex -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/buffer_append -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/ring_fifo -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include
-  OBJECT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
-  OBJECT_FILE_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
-  TARGET_SUPPORT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/buffer_append -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/ring_fifo -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
+  OBJECT_FILE_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
+  TARGET_SUPPORT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
 
-build test/usart_ex/CMakeFiles/USART_EX.dir/usart_rx.c.obj: C_COMPILER__USART_EX_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test/usart_ex/usart_rx.c || cmake_object_order_depends_target_USART_EX
+build test_core/usart_ex/CMakeFiles/USART_EX.dir/usart_rx.c.obj: C_COMPILER__USART_EX_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c || cmake_object_order_depends_target_USART_EX
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
-  DEP_FILE = test\usart_ex\CMakeFiles\USART_EX.dir\usart_rx.c.obj.d
+  DEP_FILE = test_core\usart_ex\CMakeFiles\USART_EX.dir\usart_rx.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test/usart_ex -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/buffer_append -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/ring_fifo -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include
-  OBJECT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
-  OBJECT_FILE_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
-  TARGET_SUPPORT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/buffer_append -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/ring_fifo -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
+  OBJECT_FILE_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
+  TARGET_SUPPORT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
 
-build test/usart_ex/CMakeFiles/USART_EX.dir/usart_tx.c.obj: C_COMPILER__USART_EX_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test/usart_ex/usart_tx.c || cmake_object_order_depends_target_USART_EX
+build test_core/usart_ex/CMakeFiles/USART_EX.dir/usart_tx.c.obj: C_COMPILER__USART_EX_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c || cmake_object_order_depends_target_USART_EX
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
-  DEP_FILE = test\usart_ex\CMakeFiles\USART_EX.dir\usart_tx.c.obj.d
+  DEP_FILE = test_core\usart_ex\CMakeFiles\USART_EX.dir\usart_tx.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test/usart_ex -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/buffer_append -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/ring_fifo -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include
-  OBJECT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
-  OBJECT_FILE_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
-  TARGET_SUPPORT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/buffer_append -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/ring_fifo -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
+  OBJECT_FILE_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
+  TARGET_SUPPORT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
 
 
 # =============================================================================
@@ -710,45 +710,45 @@ build test/usart_ex/CMakeFiles/USART_EX.dir/usart_tx.c.obj: C_COMPILER__USART_EX
 
 
 #############################################
-# Link the static library test\usart_ex\libUSART_EX.a
+# Link the static library test_core\usart_ex\libUSART_EX.a
 
-build test/usart_ex/libUSART_EX.a: C_STATIC_LIBRARY_LINKER__USART_EX_Debug cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj test/usart_ex/CMakeFiles/USART_EX.dir/ring_fifo/ring_fifo.c.obj test/usart_ex/CMakeFiles/USART_EX.dir/buffer_append/buffer_append.c.obj test/usart_ex/CMakeFiles/USART_EX.dir/usart_ex_init.c.obj test/usart_ex/CMakeFiles/USART_EX.dir/usart_rx.c.obj test/usart_ex/CMakeFiles/USART_EX.dir/usart_tx.c.obj || cmake/stm32cubemx/FreeRTOS
+build test_core/usart_ex/libUSART_EX.a: C_STATIC_LIBRARY_LINKER__USART_EX_Debug cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj test_core/usart_ex/CMakeFiles/USART_EX.dir/ring_fifo/ring_fifo.c.obj test_core/usart_ex/CMakeFiles/USART_EX.dir/buffer_append/buffer_append.c.obj test_core/usart_ex/CMakeFiles/USART_EX.dir/usart_ex_init.c.obj test_core/usart_ex/CMakeFiles/USART_EX.dir/usart_rx.c.obj test_core/usart_ex/CMakeFiles/USART_EX.dir/usart_tx.c.obj || cmake/stm32cubemx/FreeRTOS
   CONFIG = Debug
   LANGUAGE_COMPILE_FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3
-  OBJECT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
+  OBJECT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
-  TARGET_FILE = test\usart_ex\libUSART_EX.a
+  TARGET_FILE = test_core\usart_ex\libUSART_EX.a
   TARGET_PDB = USART_EX.a.dbg
-  TARGET_SUPPORT_DIR = test\usart_ex\CMakeFiles\USART_EX.dir
+  TARGET_SUPPORT_DIR = test_core\usart_ex\CMakeFiles\USART_EX.dir
 
 
 #############################################
 # Utility command for edit_cache
 
-build test/usart_ex/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test\usart_ex && "C:\Program Files\CMake\bin\cmake-gui.exe" -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
+build test_core/usart_ex/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test_core\usart_ex && "C:\Program Files\CMake\bin\cmake-gui.exe" -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
   DESC = Running CMake cache editor...
   pool = console
   restat = 1
 
-build test/usart_ex/edit_cache: phony test/usart_ex/CMakeFiles/edit_cache.util
+build test_core/usart_ex/edit_cache: phony test_core/usart_ex/CMakeFiles/edit_cache.util
 
 
 #############################################
 # Utility command for rebuild_cache
 
-build test/usart_ex/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test\usart_ex && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
+build test_core/usart_ex/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test_core\usart_ex && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
 
-build test/usart_ex/rebuild_cache: phony test/usart_ex/CMakeFiles/rebuild_cache.util
+build test_core/usart_ex/rebuild_cache: phony test_core/usart_ex/CMakeFiles/rebuild_cache.util
 
 # =============================================================================
 # Write statements declared in CMakeLists.txt:
-# C:/Users/wukan/Desktop/rs485test/test/CMakeLists.txt
+# C:/Users/wukan/Desktop/rs485test/test_core/CMakeLists.txt
 # =============================================================================
 
 # =============================================================================
@@ -760,15 +760,15 @@ build test/usart_ex/rebuild_cache: phony test/usart_ex/CMakeFiles/rebuild_cache.
 
 build cmake_object_order_depends_target_logger: phony || cmake_object_order_depends_target_FreeRTOS cmake_object_order_depends_target_USART_EX cmake_object_order_depends_target_logger_port
 
-build test/logger/CMakeFiles/logger.dir/logger.c.obj: C_COMPILER__logger_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test/logger/logger.c || cmake_object_order_depends_target_logger
+build test_core/logger/CMakeFiles/logger.dir/logger.c.obj: C_COMPILER__logger_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test_core/logger/logger.c || cmake_object_order_depends_target_logger
   CONFIG = Debug
   DEFINES = -DDEBUG -DENABLE_DEFAULT_PORT=1 -DSTM32G474xx -DUSE_HAL_DRIVER
-  DEP_FILE = test\logger\CMakeFiles\logger.dir\logger.c.obj.d
+  DEP_FILE = test_core\logger\CMakeFiles\logger.dir\logger.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test/logger/Inc -IC:/Users/wukan/Desktop/rs485test/test/logger/port -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test/logger/port/.
-  OBJECT_DIR = test\logger\CMakeFiles\logger.dir
-  OBJECT_FILE_DIR = test\logger\CMakeFiles\logger.dir
-  TARGET_SUPPORT_DIR = test\logger\CMakeFiles\logger.dir
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test_core/logger/Inc -IC:/Users/wukan/Desktop/rs485test/test_core/logger/port -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core/logger/port/.
+  OBJECT_DIR = test_core\logger\CMakeFiles\logger.dir
+  OBJECT_FILE_DIR = test_core\logger\CMakeFiles\logger.dir
+  TARGET_SUPPORT_DIR = test_core\logger\CMakeFiles\logger.dir
 
 
 # =============================================================================
@@ -776,45 +776,45 @@ build test/logger/CMakeFiles/logger.dir/logger.c.obj: C_COMPILER__logger_unscann
 
 
 #############################################
-# Link the static library test\logger\liblogger.a
+# Link the static library test_core\logger\liblogger.a
 
-build test/logger/liblogger.a: C_STATIC_LIBRARY_LINKER__logger_Debug cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj test/logger/port/CMakeFiles/logger_port.dir/logger_port.c.obj test/logger/CMakeFiles/logger.dir/logger.c.obj || cmake/stm32cubemx/FreeRTOS test/logger/port/logger_port test/usart_ex/libUSART_EX.a
+build test_core/logger/liblogger.a: C_STATIC_LIBRARY_LINKER__logger_Debug cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj test_core/logger/port/CMakeFiles/logger_port.dir/logger_port.c.obj test_core/logger/CMakeFiles/logger.dir/logger.c.obj || cmake/stm32cubemx/FreeRTOS test_core/logger/port/logger_port test_core/usart_ex/libUSART_EX.a
   CONFIG = Debug
   LANGUAGE_COMPILE_FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3
-  OBJECT_DIR = test\logger\CMakeFiles\logger.dir
+  OBJECT_DIR = test_core\logger\CMakeFiles\logger.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
-  TARGET_FILE = test\logger\liblogger.a
+  TARGET_FILE = test_core\logger\liblogger.a
   TARGET_PDB = logger.a.dbg
-  TARGET_SUPPORT_DIR = test\logger\CMakeFiles\logger.dir
+  TARGET_SUPPORT_DIR = test_core\logger\CMakeFiles\logger.dir
 
 
 #############################################
 # Utility command for edit_cache
 
-build test/logger/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test\logger && "C:\Program Files\CMake\bin\cmake-gui.exe" -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
+build test_core/logger/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test_core\logger && "C:\Program Files\CMake\bin\cmake-gui.exe" -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
   DESC = Running CMake cache editor...
   pool = console
   restat = 1
 
-build test/logger/edit_cache: phony test/logger/CMakeFiles/edit_cache.util
+build test_core/logger/edit_cache: phony test_core/logger/CMakeFiles/edit_cache.util
 
 
 #############################################
 # Utility command for rebuild_cache
 
-build test/logger/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test\logger && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
+build test_core/logger/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test_core\logger && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
 
-build test/logger/rebuild_cache: phony test/logger/CMakeFiles/rebuild_cache.util
+build test_core/logger/rebuild_cache: phony test_core/logger/CMakeFiles/rebuild_cache.util
 
 # =============================================================================
 # Write statements declared in CMakeLists.txt:
-# C:/Users/wukan/Desktop/rs485test/test/logger/CMakeLists.txt
+# C:/Users/wukan/Desktop/rs485test/test_core/logger/CMakeLists.txt
 # =============================================================================
 
 # =============================================================================
@@ -826,50 +826,50 @@ build test/logger/rebuild_cache: phony test/logger/CMakeFiles/rebuild_cache.util
 
 build cmake_object_order_depends_target_logger_port: phony || cmake_object_order_depends_target_FreeRTOS cmake_object_order_depends_target_USART_EX
 
-build test/logger/port/CMakeFiles/logger_port.dir/logger_port.c.obj: C_COMPILER__logger_port_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test/logger/port/logger_port.c || cmake_object_order_depends_target_logger_port
+build test_core/logger/port/CMakeFiles/logger_port.dir/logger_port.c.obj: C_COMPILER__logger_port_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test_core/logger/port/logger_port.c || cmake_object_order_depends_target_logger_port
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32G474xx -DUSE_HAL_DRIVER
-  DEP_FILE = test\logger\port\CMakeFiles\logger_port.dir\logger_port.c.obj.d
+  DEP_FILE = test_core\logger\port\CMakeFiles\logger_port.dir\logger_port.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test/logger/port/. -IC:/Users/wukan/Desktop/rs485test/test/logger/port/../Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/./Inc
-  OBJECT_DIR = test\logger\port\CMakeFiles\logger_port.dir
-  OBJECT_FILE_DIR = test\logger\port\CMakeFiles\logger_port.dir
-  TARGET_SUPPORT_DIR = test\logger\port\CMakeFiles\logger_port.dir
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test_core/logger/port/. -IC:/Users/wukan/Desktop/rs485test/test_core/logger/port/../Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/./Inc
+  OBJECT_DIR = test_core\logger\port\CMakeFiles\logger_port.dir
+  OBJECT_FILE_DIR = test_core\logger\port\CMakeFiles\logger_port.dir
+  TARGET_SUPPORT_DIR = test_core\logger\port\CMakeFiles\logger_port.dir
 
 
 
 #############################################
 # Object library logger_port
 
-build test/logger/port/logger_port: phony test/logger/port/CMakeFiles/logger_port.dir/logger_port.c.obj
+build test_core/logger/port/logger_port: phony test_core/logger/port/CMakeFiles/logger_port.dir/logger_port.c.obj
 
 
 #############################################
 # Utility command for edit_cache
 
-build test/logger/port/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test\logger\port && "C:\Program Files\CMake\bin\cmake-gui.exe" -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
+build test_core/logger/port/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test_core\logger\port && "C:\Program Files\CMake\bin\cmake-gui.exe" -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
   DESC = Running CMake cache editor...
   pool = console
   restat = 1
 
-build test/logger/port/edit_cache: phony test/logger/port/CMakeFiles/edit_cache.util
+build test_core/logger/port/edit_cache: phony test_core/logger/port/CMakeFiles/edit_cache.util
 
 
 #############################################
 # Utility command for rebuild_cache
 
-build test/logger/port/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test\logger\port && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
+build test_core/logger/port/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test_core\logger\port && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
 
-build test/logger/port/rebuild_cache: phony test/logger/port/CMakeFiles/rebuild_cache.util
+build test_core/logger/port/rebuild_cache: phony test_core/logger/port/CMakeFiles/rebuild_cache.util
 
 # =============================================================================
 # Write statements declared in CMakeLists.txt:
-# C:/Users/wukan/Desktop/rs485test/test/CMakeLists.txt
+# C:/Users/wukan/Desktop/rs485test/test_core/CMakeLists.txt
 # =============================================================================
 
 # =============================================================================
@@ -881,25 +881,25 @@ build test/logger/port/rebuild_cache: phony test/logger/port/CMakeFiles/rebuild_
 
 build cmake_object_order_depends_target_Misc: phony || cmake_object_order_depends_target_FreeRTOS cmake_object_order_depends_target_USART_EX cmake_object_order_depends_target_logger cmake_object_order_depends_target_logger_port
 
-build test/Misc/CMakeFiles/Misc.dir/KEY/key.c.obj: C_COMPILER__Misc_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test/Misc/KEY/key.c || cmake_object_order_depends_target_Misc
+build test_core/Misc/CMakeFiles/Misc.dir/KEY/key.c.obj: C_COMPILER__Misc_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test_core/Misc/KEY/key.c || cmake_object_order_depends_target_Misc
   CONFIG = Debug
   DEFINES = -DDEBUG -DENABLE_DEFAULT_PORT=1 -DSTM32G474xx -DUSE_HAL_DRIVER
-  DEP_FILE = test\Misc\CMakeFiles\Misc.dir\KEY\key.c.obj.d
+  DEP_FILE = test_core\Misc\CMakeFiles\Misc.dir\KEY\key.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test/Misc/KEY -IC:/Users/wukan/Desktop/rs485test/test/Misc/LED -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/test/logger/Inc -IC:/Users/wukan/Desktop/rs485test/test/logger/port/.
-  OBJECT_DIR = test\Misc\CMakeFiles\Misc.dir
-  OBJECT_FILE_DIR = test\Misc\CMakeFiles\Misc.dir\KEY
-  TARGET_SUPPORT_DIR = test\Misc\CMakeFiles\Misc.dir
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test_core/Misc/KEY -IC:/Users/wukan/Desktop/rs485test/test_core/Misc/LED -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/test_core/logger/Inc -IC:/Users/wukan/Desktop/rs485test/test_core/logger/port/.
+  OBJECT_DIR = test_core\Misc\CMakeFiles\Misc.dir
+  OBJECT_FILE_DIR = test_core\Misc\CMakeFiles\Misc.dir\KEY
+  TARGET_SUPPORT_DIR = test_core\Misc\CMakeFiles\Misc.dir
 
-build test/Misc/CMakeFiles/Misc.dir/LED/led.c.obj: C_COMPILER__Misc_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test/Misc/LED/led.c || cmake_object_order_depends_target_Misc
+build test_core/Misc/CMakeFiles/Misc.dir/LED/led.c.obj: C_COMPILER__Misc_unscanned_Debug C$:/Users/wukan/Desktop/rs485test/test_core/Misc/LED/led.c || cmake_object_order_depends_target_Misc
   CONFIG = Debug
   DEFINES = -DDEBUG -DENABLE_DEFAULT_PORT=1 -DSTM32G474xx -DUSE_HAL_DRIVER
-  DEP_FILE = test\Misc\CMakeFiles\Misc.dir\LED\led.c.obj.d
+  DEP_FILE = test_core\Misc\CMakeFiles\Misc.dir\LED\led.c.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test/Misc/KEY -IC:/Users/wukan/Desktop/rs485test/test/Misc/LED -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/test/logger/Inc -IC:/Users/wukan/Desktop/rs485test/test/logger/port/.
-  OBJECT_DIR = test\Misc\CMakeFiles\Misc.dir
-  OBJECT_FILE_DIR = test\Misc\CMakeFiles\Misc.dir\LED
-  TARGET_SUPPORT_DIR = test\Misc\CMakeFiles\Misc.dir
+  INCLUDES = -IC:/Users/wukan/Desktop/rs485test/test_core/Misc/KEY -IC:/Users/wukan/Desktop/rs485test/test_core/Misc/LED -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Core/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32G4xx/Include -IC:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/../../Drivers/CMSIS/Include -IC:/Users/wukan/Desktop/rs485test/test_core/usart_ex/./Inc -IC:/Users/wukan/Desktop/rs485test/test_core/logger/Inc -IC:/Users/wukan/Desktop/rs485test/test_core/logger/port/.
+  OBJECT_DIR = test_core\Misc\CMakeFiles\Misc.dir
+  OBJECT_FILE_DIR = test_core\Misc\CMakeFiles\Misc.dir\LED
+  TARGET_SUPPORT_DIR = test_core\Misc\CMakeFiles\Misc.dir
 
 
 # =============================================================================
@@ -907,66 +907,66 @@ build test/Misc/CMakeFiles/Misc.dir/LED/led.c.obj: C_COMPILER__Misc_unscanned_De
 
 
 #############################################
-# Link the static library test\Misc\libMisc.a
+# Link the static library test_core\Misc\libMisc.a
 
-build test/Misc/libMisc.a: C_STATIC_LIBRARY_LINKER__Misc_Debug cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj test/Misc/CMakeFiles/Misc.dir/KEY/key.c.obj test/Misc/CMakeFiles/Misc.dir/LED/led.c.obj || cmake/stm32cubemx/FreeRTOS test/logger/liblogger.a test/logger/port/logger_port test/usart_ex/libUSART_EX.a
+build test_core/Misc/libMisc.a: C_STATIC_LIBRARY_LINKER__Misc_Debug cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj test_core/Misc/CMakeFiles/Misc.dir/KEY/key.c.obj test_core/Misc/CMakeFiles/Misc.dir/LED/led.c.obj || cmake/stm32cubemx/FreeRTOS test_core/logger/liblogger.a test_core/logger/port/logger_port test_core/usart_ex/libUSART_EX.a
   CONFIG = Debug
   LANGUAGE_COMPILE_FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3
-  OBJECT_DIR = test\Misc\CMakeFiles\Misc.dir
+  OBJECT_DIR = test_core\Misc\CMakeFiles\Misc.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
-  TARGET_FILE = test\Misc\libMisc.a
+  TARGET_FILE = test_core\Misc\libMisc.a
   TARGET_PDB = Misc.a.dbg
-  TARGET_SUPPORT_DIR = test\Misc\CMakeFiles\Misc.dir
+  TARGET_SUPPORT_DIR = test_core\Misc\CMakeFiles\Misc.dir
 
 
 #############################################
 # Utility command for edit_cache
 
-build test/Misc/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test\Misc && "C:\Program Files\CMake\bin\cmake-gui.exe" -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
+build test_core/Misc/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test_core\Misc && "C:\Program Files\CMake\bin\cmake-gui.exe" -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
   DESC = Running CMake cache editor...
   pool = console
   restat = 1
 
-build test/Misc/edit_cache: phony test/Misc/CMakeFiles/edit_cache.util
+build test_core/Misc/edit_cache: phony test_core/Misc/CMakeFiles/edit_cache.util
 
 
 #############################################
 # Utility command for rebuild_cache
 
-build test/Misc/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test\Misc && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
+build test_core/Misc/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\wukan\Desktop\rs485test\build\Debug\test_core\Misc && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\wukan\Desktop\rs485test -BC:\Users\wukan\Desktop\rs485test\build\Debug"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
 
-build test/Misc/rebuild_cache: phony test/Misc/CMakeFiles/rebuild_cache.util
+build test_core/Misc/rebuild_cache: phony test_core/Misc/CMakeFiles/rebuild_cache.util
 
 # =============================================================================
 # Target aliases.
 
 build FreeRTOS: phony cmake/stm32cubemx/FreeRTOS
 
-build Misc: phony test/Misc/libMisc.a
+build Misc: phony test_core/Misc/libMisc.a
 
 build STM32_Drivers: phony cmake/stm32cubemx/STM32_Drivers
 
-build USART_EX: phony test/usart_ex/libUSART_EX.a
+build USART_EX: phony test_core/usart_ex/libUSART_EX.a
 
-build libMisc.a: phony test/Misc/libMisc.a
+build libMisc.a: phony test_core/Misc/libMisc.a
 
-build libUSART_EX.a: phony test/usart_ex/libUSART_EX.a
+build libUSART_EX.a: phony test_core/usart_ex/libUSART_EX.a
 
-build liblogger.a: phony test/logger/liblogger.a
+build liblogger.a: phony test_core/logger/liblogger.a
 
-build libmain_test.a: phony test/libmain_test.a
+build libmain_test.a: phony test_core/libmain_test.a
 
-build logger: phony test/logger/liblogger.a
+build logger: phony test_core/logger/liblogger.a
 
-build logger_port: phony test/logger/port/logger_port
+build logger_port: phony test_core/logger/port/logger_port
 
-build main_test: phony test/libmain_test.a
+build main_test: phony test_core/libmain_test.a
 
 build test: phony test.elf
 
@@ -978,7 +978,7 @@ build test: phony test.elf
 #############################################
 # Folder: C:/Users/wukan/Desktop/rs485test/build/Debug
 
-build all: phony test.elf cmake/stm32cubemx/all test/all
+build all: phony test.elf cmake/stm32cubemx/all test_core/all
 
 # =============================================================================
 
@@ -990,37 +990,37 @@ build cmake/stm32cubemx/all: phony cmake/stm32cubemx/STM32_Drivers cmake/stm32cu
 # =============================================================================
 
 #############################################
-# Folder: C:/Users/wukan/Desktop/rs485test/build/Debug/test
+# Folder: C:/Users/wukan/Desktop/rs485test/build/Debug/test_core
 
-build test/all: phony test/libmain_test.a test/usart_ex/all test/logger/all test/Misc/all
-
-# =============================================================================
-
-#############################################
-# Folder: C:/Users/wukan/Desktop/rs485test/build/Debug/test/Misc
-
-build test/Misc/all: phony test/Misc/libMisc.a
+build test_core/all: phony test_core/libmain_test.a test_core/usart_ex/all test_core/logger/all test_core/Misc/all
 
 # =============================================================================
 
 #############################################
-# Folder: C:/Users/wukan/Desktop/rs485test/build/Debug/test/logger
+# Folder: C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/Misc
 
-build test/logger/all: phony test/logger/liblogger.a test/logger/port/all
-
-# =============================================================================
-
-#############################################
-# Folder: C:/Users/wukan/Desktop/rs485test/build/Debug/test/logger/port
-
-build test/logger/port/all: phony test/logger/port/logger_port
+build test_core/Misc/all: phony test_core/Misc/libMisc.a
 
 # =============================================================================
 
 #############################################
-# Folder: C:/Users/wukan/Desktop/rs485test/build/Debug/test/usart_ex
+# Folder: C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/logger
 
-build test/usart_ex/all: phony test/usart_ex/libUSART_EX.a
+build test_core/logger/all: phony test_core/logger/liblogger.a test_core/logger/port/all
+
+# =============================================================================
+
+#############################################
+# Folder: C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/logger/port
+
+build test_core/logger/port/all: phony test_core/logger/port/logger_port
+
+# =============================================================================
+
+#############################################
+# Folder: C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/usart_ex
+
+build test_core/usart_ex/all: phony test_core/usart_ex/libUSART_EX.a
 
 # =============================================================================
 # Built-in targets
@@ -1029,14 +1029,14 @@ build test/usart_ex/all: phony test/usart_ex/libUSART_EX.a
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja C$:/Users/wukan/Desktop/rs485test/build/Debug/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/cmake/stm32cubemx/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/test/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/test/usart_ex/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/test/logger/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/test/logger/port/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/test/Misc/cmake_install.cmake: RERUN_CMAKE | C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeASMInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCXXInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-ASM.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-CXX.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Platform/Generic.cmake C$:/Users/wukan/Desktop/rs485test/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/cmake/gcc-arm-none-eabi.cmake C$:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test/Misc/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test/logger/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test/logger/port/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test/usart_ex/CMakeLists.txt CMakeCache.txt CMakeFiles/4.3.1/CMakeASMCompiler.cmake CMakeFiles/4.3.1/CMakeCCompiler.cmake CMakeFiles/4.3.1/CMakeCXXCompiler.cmake CMakeFiles/4.3.1/CMakeSystem.cmake
+build build.ninja C$:/Users/wukan/Desktop/rs485test/build/Debug/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/cmake/stm32cubemx/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/test_core/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/test_core/usart_ex/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/test_core/logger/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/test_core/logger/port/cmake_install.cmake C$:/Users/wukan/Desktop/rs485test/build/Debug/test_core/Misc/cmake_install.cmake: RERUN_CMAKE | C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeASMInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCXXInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-ASM.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-CXX.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Platform/Generic.cmake C$:/Users/wukan/Desktop/rs485test/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/cmake/gcc-arm-none-eabi.cmake C$:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test_core/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test_core/Misc/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test_core/logger/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test_core/logger/port/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test_core/usart_ex/CMakeLists.txt CMakeCache.txt CMakeFiles/4.3.1/CMakeASMCompiler.cmake CMakeFiles/4.3.1/CMakeCCompiler.cmake CMakeFiles/4.3.1/CMakeCXXCompiler.cmake CMakeFiles/4.3.1/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeASMInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCXXInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-ASM.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-CXX.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Platform/Generic.cmake C$:/Users/wukan/Desktop/rs485test/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/cmake/gcc-arm-none-eabi.cmake C$:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test/Misc/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test/logger/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test/logger/port/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test/usart_ex/CMakeLists.txt CMakeCache.txt CMakeFiles/4.3.1/CMakeASMCompiler.cmake CMakeFiles/4.3.1/CMakeCCompiler.cmake CMakeFiles/4.3.1/CMakeCXXCompiler.cmake CMakeFiles/4.3.1/CMakeSystem.cmake: phony
+build C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeASMInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCXXInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-ASM.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU-CXX.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Compiler/GNU.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-4.3/Modules/Platform/Generic.cmake C$:/Users/wukan/Desktop/rs485test/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/cmake/gcc-arm-none-eabi.cmake C$:/Users/wukan/Desktop/rs485test/cmake/stm32cubemx/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test_core/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test_core/Misc/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test_core/logger/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test_core/logger/port/CMakeLists.txt C$:/Users/wukan/Desktop/rs485test/test_core/usart_ex/CMakeLists.txt CMakeCache.txt CMakeFiles/4.3.1/CMakeASMCompiler.cmake CMakeFiles/4.3.1/CMakeCCompiler.cmake CMakeFiles/4.3.1/CMakeCXXCompiler.cmake CMakeFiles/4.3.1/CMakeSystem.cmake: phony
 
 
 #############################################

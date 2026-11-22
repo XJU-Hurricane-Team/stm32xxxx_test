@@ -1,0 +1,10 @@
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c:80:23:uart_tx_identify	16	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c:139:6:uart_ex_tx_init	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c:186:6:uart_ex_tx_deinit	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c:211:5:uart_printf	36	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c:248:10:uart_dmatx_write	32	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c:283:10:uart_dmatx_send	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c:329:9:uart_dmatx_resize_buf	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c:369:10:uart_dmatx_get_buf_size	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c:390:13:unitree_uart_tx_cplt_callback	16	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_tx.c:399:6:HAL_UART_TxCpltCallback	16	static

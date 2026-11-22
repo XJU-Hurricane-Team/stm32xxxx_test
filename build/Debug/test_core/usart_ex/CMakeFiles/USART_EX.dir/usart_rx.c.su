@@ -1,0 +1,15 @@
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:94:24:uart_rx_identify	16	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:153:6:uart_ex_rx_init	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:210:6:uart_ex_rx_deinit	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:234:6:uart_dmarx_idle_callback	32	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:279:6:uart_dmarx_halfdone_callback	32	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:312:6:uart_dmarx_done_callback	32	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:356:10:uart_dmarx_read	32	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:386:9:uart_dmarx_resize_fifo	32	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:412:10:uart_dmarx_get_buf_size	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:427:10:uart_dmarx_get_fifo_size	24	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:446:5:uart_scanf	44	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:487:6:HAL_UART_ErrorCallback	32	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:550:13:unitree_uart_rx_cplt_callback	16	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:559:6:HAL_UART_RxCpltCallback	16	static
+C:/Users/wukan/Desktop/rs485test/test_core/usart_ex/usart_rx.c:571:6:HAL_UART_RxHalfCpltCallback	16	static

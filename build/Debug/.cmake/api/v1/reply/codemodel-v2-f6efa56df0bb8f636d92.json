@@ -1,0 +1,246 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "stm32cubemx::@768a070a0fe75716b479",
+					"jsonFile" : "target-stm32cubemx-Debug-2e773474ba86ab9eaf04.json",
+					"name" : "stm32cubemx",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"jsonFile" : "directory-.-Debug-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						7
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"build" : "cmake/stm32cubemx",
+					"jsonFile" : "directory-cmake.stm32cubemx-Debug-720efe0a241989607e76.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "cmake/stm32cubemx",
+					"targetIndexes" : 
+					[
+						0,
+						2
+					]
+				},
+				{
+					"build" : "test_core",
+					"childIndexes" : 
+					[
+						3,
+						4,
+						6
+					],
+					"jsonFile" : "directory-test_core-Debug-6b28558625196e63c0fb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "test_core",
+					"targetIndexes" : 
+					[
+						6
+					]
+				},
+				{
+					"build" : "test_core/usart_ex",
+					"jsonFile" : "directory-test_core.usart_ex-Debug-06147b7edf7524c3cae5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "test_core/usart_ex",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "test_core/logger",
+					"childIndexes" : 
+					[
+						5
+					],
+					"jsonFile" : "directory-test_core.logger-Debug-6a28ee2236310433de48.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "test_core/logger",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "test_core/logger/port",
+					"jsonFile" : "directory-test_core.logger.port-Debug-b5677b5ac3e56f364a5c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 0,
+					"source" : "test_core/logger/port",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "test_core/Misc",
+					"jsonFile" : "directory-test_core.Misc-Debug-230490f25fbdcbabb7f1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "test_core/Misc",
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					],
+					"name" : "test",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "FreeRTOS::@768a070a0fe75716b479",
+					"jsonFile" : "target-FreeRTOS-Debug-71cbe92b96e4374b607b.json",
+					"name" : "FreeRTOS",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "Misc::@5c6214d664306b7b2d00",
+					"jsonFile" : "target-Misc-Debug-216a7b93253eb51bf06d.json",
+					"name" : "Misc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "STM32_Drivers::@768a070a0fe75716b479",
+					"jsonFile" : "target-STM32_Drivers-Debug-b8cf4c83bcca7a773975.json",
+					"name" : "STM32_Drivers",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "USART_EX::@d52e6a3d8b6af5bd38cc",
+					"jsonFile" : "target-USART_EX-Debug-ab6b55d78280c7c9899a.json",
+					"name" : "USART_EX",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "logger::@3791af374c7581d0394e",
+					"jsonFile" : "target-logger-Debug-75942123235c93718a96.json",
+					"name" : "logger",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "logger_port::@0ecc9fc889c032924a38",
+					"jsonFile" : "target-logger_port-Debug-3ec22e05d795ec8966cc.json",
+					"name" : "logger_port",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "main_test::@474530710b4796993a02",
+					"jsonFile" : "target-main_test-Debug-c2ffa7f5758ae5723f8b.json",
+					"name" : "main_test",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test-Debug-d37c5bd290baba19a706.json",
+					"name" : "test",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/wukan/Desktop/rs485test/build/Debug",
+		"source" : "C:/Users/wukan/Desktop/rs485test"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	}
+}

@@ -44,7 +44,7 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/wukan/Desktop/rs485test/build/Debug/test/cmake_install.cmake")
+  include("C:/Users/wukan/Desktop/rs485test/build/Debug/test_core/cmake_install.cmake")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT

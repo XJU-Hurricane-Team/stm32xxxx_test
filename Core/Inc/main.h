@@ -62,6 +62,8 @@ void Error_Handler(void);
 #define LED0_GPIO_Port GPIOE
 #define SW4_Pin GPIO_PIN_13
 #define SW4_GPIO_Port GPIOC
+#define RS485_EX_Pin GPIO_PIN_6
+#define RS485_EX_GPIO_Port GPIOA
 #define LED1_Pin GPIO_PIN_7
 #define LED1_GPIO_Port GPIOE
 #define LED2_Pin GPIO_PIN_8
