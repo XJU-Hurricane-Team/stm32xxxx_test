@@ -1,6 +1,6 @@
 # 杂项模块 包括了led key 等等
 
-set(LIB_NAME Misc)
+set(LIB_NAME Misc_test)
 
 add_library(${LIB_NAME} STATIC
     ./KEY/key.c

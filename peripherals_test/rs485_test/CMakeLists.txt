@@ -13,5 +13,3 @@ FreeRTOS
 USART_EX
 logger
 )
-
-target_compile_definitions(${LIB_NAME} PUBLIC ENABLE_RS485_TEST)

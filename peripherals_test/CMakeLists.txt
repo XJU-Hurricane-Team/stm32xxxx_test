@@ -32,7 +32,7 @@ endif()
 
 if(ENABLE_MISC_TEST)
 add_subdirectory(Misc)
-target_link_libraries(${LIB_NAME} PRIVATE Misc)
+target_link_libraries(${LIB_NAME} PRIVATE Misc_test)
 target_compile_definitions(${LIB_NAME} PRIVATE PERIPHERALS_ENABLE_MISC)
 endif()
 
