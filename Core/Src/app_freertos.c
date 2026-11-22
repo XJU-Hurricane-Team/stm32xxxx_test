@@ -26,7 +26,7 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "main_test.h"
-#include "rs485.h"
+#include "peripherals_test.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -155,7 +155,7 @@ void StartDefaultTask(void *argument)
 {
   /* USER CODE BEGIN StartDefaultTask */
   test_init();
-  (void)rs485_test_init();
+  peripherals_test_init();
 
   /* Infinite loop */
   for(;;)
