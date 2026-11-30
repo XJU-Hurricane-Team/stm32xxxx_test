@@ -154,8 +154,10 @@ void MX_FREERTOS_Init(void) {
 void StartDefaultTask(void *argument)
 {
   /* USER CODE BEGIN StartDefaultTask */
-  test_init();
-  peripherals_test_init();
+
+  test_init();            //测试基础环境准备
+  peripherals_test_init();//各种外设测试程序启动
+  vTaskDelete(NULL);
 
   /* Infinite loop */
   for(;;)

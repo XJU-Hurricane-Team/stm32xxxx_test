@@ -24,6 +24,10 @@
 #include "adc.h"
 #endif
 
+#ifdef PERIPHERALS_ENABLE_CAN
+#include "can_main_test.h"
+#endif
+
 void peripherals_test_init(void)
 {
 #ifdef PERIPHERALS_ENABLE_RS485
@@ -49,5 +53,10 @@ void peripherals_test_init(void)
 #ifdef PERIPHERALS_ENABLE_ADC
     (void)adc_test_init();
     LOGT_I("adc test enabled");
+#endif
+
+#ifdef PERIPHERALS_ENABLE_CAN
+    (void)can_test_init();
+    LOGT_I("can test enabled");
 #endif
 }

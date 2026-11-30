@@ -89,7 +89,13 @@ void Error_Handler(void);
 #define SPI1_CS_EXTI_IRQn EXTI0_IRQn
 
 /* USER CODE BEGIN Private defines */
-
+/* CubeMX 重新生成后 PE7 的 LED1 标签丢失，测试程序仍在使用 */
+#ifndef LED1_Pin
+#define LED1_Pin GPIO_PIN_7
+#endif
+#ifndef LED1_GPIO_Port
+#define LED1_GPIO_Port GPIOE
+#endif
 /* USER CODE END Private defines */
 
 #ifdef __cplusplus
