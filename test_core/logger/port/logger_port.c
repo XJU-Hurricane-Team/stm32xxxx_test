@@ -39,7 +39,7 @@ bool logger_port_uart_init(UART_HandleTypeDef *huart)
 
 */
 
-#define huart huart3
+#define huart huart_debug
 
 bool logger_port_init(void)
 {

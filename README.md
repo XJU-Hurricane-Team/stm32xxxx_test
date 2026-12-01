@@ -39,6 +39,46 @@
 2. 直接烧录可以使用默认的测试程序
 3. 如果还要额外功能向peripheral_test.c里写测试程序即可(记得用git或求助AI)
 
+### 修改 CMake 开关后注意缓存
+
+`option()` 的值会保存在 `build/<Preset>/CMakeCache.txt` 里。只在
+`CMakeLists.txt` 里把默认值改成 ON/OFF **不会覆盖已有的缓存**，所以经常
+出现“明明关了，程序里还在跑”的情况。改完开关后按下面任一种方式更新缓存：
+
+```powershell
+# 1. 直接指定要改的选项（最常用）
+cmake -S . -B build/Debug -DENABLE_SPI_TEST=ON -DENABLE_I2C_TEST=OFF
+cmake --build build/Debug
+
+# 2. 让 CMakeLists.txt 里的默认值重新生效
+cmake -S . -B build/Debug -U "ENABLE_*_TEST"
+
+# 3. 彻底重新生成配置（CMake 3.24+）
+cmake --fresh -S . -B build/Debug
+```
+
+VSCode 里也可以按 `Ctrl+Shift+P` 执行：
+
+```
+CMake: Delete Cache and Reconfigure
+```
+
+或者直接删除 `build/Debug` 文件夹再重新配置。
+
+如果不想每次都手动改缓存，建议把测试组合写进 `CMakePresets.json` 的
+`cacheVariables`，例如：
+
+```json
+"cacheVariables": {
+    "ENABLE_RS485_TEST": "OFF",
+    "ENABLE_MISC_TEST": "OFF",
+    "ENABLE_SPI_TEST": "OFF",
+    "ENABLE_I2C_TEST": "OFF",
+    "ENABLE_ADC_TEST": "OFF",
+    "ENABLE_CAN_TEST": "ON"
+}
+```
+
 
 ## 希望大家可以总结测试结果
 

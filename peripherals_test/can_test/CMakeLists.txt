@@ -5,8 +5,8 @@
 #   注意：M3508 与 M2006 共用反馈 ID，不要在同一路 CAN 上同时启用。
 #
 
-option(ENABLE_GM6020_TEST "使用 GM6020 测试程序" ON)
-option(ENABLE_GM3508_TEST "使用 GM3508 测试程序" OFF)
+option(ENABLE_GM6020_TEST "使用 GM6020 测试程序" OFF)
+option(ENABLE_GM3508_TEST "使用 GM3508 测试程序" ON)
 option(ENABLE_M2006_TEST "使用 M2006 测试程序" OFF)
 option(ENABLE_DAMIAO_TEST "使用达妙电机测试程序" OFF)
 
