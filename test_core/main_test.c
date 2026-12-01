@@ -29,6 +29,7 @@ static void test_task(void *argument)
     (void)argument;
 
     LOGT_I("test_task started");
+    LOGT_I("STM32G474 石");//标注板子型号
 
     for (;;)
     {

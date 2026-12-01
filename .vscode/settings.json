@@ -1,5 +1,4 @@
 {
-    "clangd.path": "C:/msys64/clang64/bin/clangd.exe",
     "clangd.arguments": [
         "--query-driver=*arm-none-eabi-gcc*",
         "--background-index",
@@ -10,7 +9,7 @@
     "C_Cpp.intelliSenseEngine": "disabled",
     "stm32flash.projectProfiles": {
         ".": {
-            "serialNumber": "35FF6D064243343235210857"
+            "serialNumber": "2C30151A7315303030303032"
         }
     }
 }
